@@ -1,0 +1,3 @@
+## Welcome to the AndroidBarChartView wiki!
+
+Its an simple custom view which can be used for generating bar charts in Android. It's free to use for all types of uses (commercial, non commercial). If you want to modify this code, please raise PR here so this view could be enhanced in future. Please let me know **if you are using this in your code, so that I can list the users/apps here**. Thank you, and happy coding. :)
